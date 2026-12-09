@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NGLG — Masonic Lineage · Τεκτονική Καταγωγή · Linaje Masónico</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Crimson+Text:wght@400;600;700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14284b;--navy2:#1f3a66;--gold:#a8823a;--gold2:#c9a55c;--ink:#1d1d1f;--muted:#5a5f6b;--paper:#fbf8f1;--line:#d9d1bf;
+--eng:#7a1f2b;--engbg:#f7ecec;--cont:#2d5a3d;--contbg:#ecf3ee;--gr:#1f3a66;--grbg:#e9eef7;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1800px;background:var(--paper);font-family:"Source Sans 3",sans-serif;color:var(--ink)}
+.wrap{position:relative;padding:60px 70px 50px}
+header{text-align:center;border-bottom:3px double var(--gold);padding-bottom:26px;margin-bottom:22px}
+.eyebrow{font-size:20px;letter-spacing:6px;text-transform:uppercase;color:var(--gold);font-weight:600}
+h1{font-family:"Crimson Text","Cardo","GFS Baskerville",serif;font-size:66px;color:var(--navy);line-height:1.05;margin:10px 0 8px;font-weight:700}
+.sub{font-size:24px;color:var(--muted)}
+.spine{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin:18px auto 6px;font-size:19px;font-weight:600;color:var(--navy)}
+.spine span.n{background:#fff;border:1.5px solid var(--gold2);border-radius:20px;padding:5px 14px}
+.spine span.a{color:var(--gold);font-size:22px}
+.lanes{display:grid;grid-template-columns:130px 1fr 1fr 1fr;column-gap:96px}
+.lh{font-family:"Crimson Text","Cardo","GFS Baskerville",serif;font-size:30px;font-weight:700;text-align:center;padding:12px 8px;border-radius:8px 8px 0 0;color:#fff}
+.lh small{display:block;font-family:"Source Sans 3";font-size:16px;font-weight:400;letter-spacing:1px;opacity:.9}
+.lh.e{background:var(--eng)}.lh.c{background:var(--cont)}.lh.g{background:var(--gr)}
+.era{display:contents}
+.yr{font-family:"Crimson Text","Cardo","GFS Baskerville",serif;font-size:30px;font-weight:700;color:var(--gold);text-align:right;padding-top:26px;border-top:1px solid var(--line)}
+.yr small{display:block;font-family:"Source Sans 3";font-size:15px;color:var(--muted);font-weight:600;letter-spacing:1px;text-transform:uppercase}
+.cell{border-top:1px solid var(--line);padding:26px 0 26px;display:flex;flex-direction:column;gap:22px;position:relative}
+.cell.e{background:linear-gradient(var(--engbg),var(--engbg)) center/100% 100% no-repeat}
+.box{position:relative;background:#fff;border-radius:10px;padding:14px 18px 15px;box-shadow:0 2px 6px rgba(20,40,75,.10);border-left:7px solid;z-index:2}
+.e .box,.box.e{border-color:var(--eng)}.c .box,.box.c{border-color:var(--cont)}.g .box,.box.g{border-color:var(--gr)}
+.date{font-size:16px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+.t{font-family:"Crimson Text","Cardo","GFS Baskerville",serif;font-size:27px;font-weight:700;line-height:1.1;color:var(--navy);margin:3px 0 5px}
+.d{font-size:17.5px;line-height:1.35;color:#333}
+.d b{color:var(--navy)}
+.box.small{padding:10px 16px}
+.box.small .t{font-size:23px}
+.box.key{background:var(--navy);color:#fff;border-color:var(--gold)}
+.box.key .t{color:#fff}.box.key .d{color:#e6e9f0}.box.key .d b{color:var(--gold2)}.box.key .date{color:var(--gold2)}
+.box.big{border:3px solid var(--gold);border-left-width:9px}
+.box.big .t{font-size:34px}
+.nglg{display:block}
+.recog{background:rgba(255,255,255,.97);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:14px 20px;z-index:2;position:relative}
+.recog h4{font-family:"Crimson Text","Cardo","GFS Baskerville",serif;font-size:24px;color:var(--navy);margin-bottom:6px}
+.recog table{width:100%;font-size:17px;border-collapse:collapse}
+.recog td{padding:5px 0;border-bottom:1px dotted var(--line)}
+.recog td:last-child{text-align:right;font-weight:700;color:var(--navy)}
+.pill{display:inline-block;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:2px 8px;border-radius:10px;background:#f3ead6;color:#7a5a1c;margin-left:6px;vertical-align:middle}
+svg#links{position:absolute;left:0;top:0;pointer-events:none;z-index:1}
+.legend{display:flex;gap:40px;justify-content:center;align-items:center;margin:30px 0 18px;font-size:18px;color:var(--muted)}
+.legend i{display:inline-block;width:60px;height:0;border-top:3px solid var(--navy);vertical-align:middle;margin-right:10px}
+.legend i.p{border-top:3px dashed var(--gold)}
+.legend i.q{border-top:3px dotted #8a8f99}
+.notes{border-top:3px double var(--gold);padding-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px 40px;font-size:15.5px;line-height:1.4;color:var(--muted)}
+.notes b{color:var(--navy)}
+.foot{margin-top:16px;text-align:center;font-size:15px;color:var(--muted);letter-spacing:.5px}
+.irr{margin-top:10px;border:2px solid #b3121f;background:#fdecee;border-radius:8px;padding:9px 12px;color:#b3121f;font-size:16.5px;line-height:1.35}
+.irr b{color:#b3121f}.irr-h{font-weight:800;letter-spacing:1px;text-transform:uppercase;font-size:15px;margin-bottom:3px}
+.motto{display:inline-block;margin:2px 0 10px;padding:6px 16px;border:1.5px solid var(--gold2);border-radius:6px;color:var(--gold2);font-family:"Crimson Text","Cardo","GFS Baskerville",serif;font-size:24px;font-style:italic;font-weight:600}
+.lodges{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:14px}
+.lodges span{white-space:nowrap;font-size:18px !important;background:rgba(255,255,255,.08);border:1px solid rgba(201,165,92,.6);border-radius:6px;padding:6px 8px;text-align:center;font-family:"Crimson Text","Cardo","GFS Baskerville",serif;font-size:20px;color:#fff}
+.lodges-h{margin-top:16px;font-size:14px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold2)}
+
+/* ---- 3D layer ---- */
+body{background:radial-gradient(ellipse at 50% 0%,#fffdf7 0%,#f6f0e2 55%,#ece3cf 100%)}
+.box{background:linear-gradient(180deg,#ffffff 0%,#f7f4ee 100%);box-shadow:0 1px 0 #fff inset,0 -2px 0 rgba(0,0,0,.04) inset,0 2px 3px rgba(20,40,75,.12),0 8px 18px rgba(20,40,75,.14),0 18px 34px -12px rgba(20,40,75,.22);border-radius:12px;padding-right:86px}
+.box.key{background:linear-gradient(160deg,#25427a 0%,#14284b 55%,#0d1c36 100%);box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 3px 4px rgba(10,20,40,.25),0 12px 26px rgba(10,20,40,.30),0 26px 44px -14px rgba(10,20,40,.45)}
+.box::after{display:none;content:"";position:absolute;left:0;right:0;top:0;height:45%;border-radius:12px 12px 40% 40%/12px 12px 18px 18px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));pointer-events:none}
+.box.key::after{background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,0))}
+.lh{position:relative;box-shadow:0 2px 0 rgba(255,255,255,.25) inset,0 -4px 0 rgba(0,0,0,.18) inset,0 10px 20px rgba(0,0,0,.22);text-shadow:0 2px 3px rgba(0,0,0,.35);border-radius:12px 12px 4px 4px}
+.lh.e{background:linear-gradient(180deg,#9a2a39,#6a1622)}.lh.c{background:linear-gradient(180deg,#3d7552,#244a32)}.lh.g{background:linear-gradient(180deg,#2c4f88,#172e55)}
+.cell.e{background:linear-gradient(90deg,rgba(122,31,43,.05),rgba(122,31,43,.11),rgba(122,31,43,.05))}
+.yr{display:flex;flex-direction:column;align-items:center;padding-top:22px}
+.coin{width:104px;height:104px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Crimson Text","Cardo","GFS Baskerville",serif;font-weight:700;font-size:31px;color:#5a3f0e;
+background:radial-gradient(circle at 32% 28%,#fff6d8 0%,#f0d590 22%,#c9a55c 52%,#97722e 82%,#6e5120 100%);
+box-shadow:0 2px 0 rgba(255,255,255,.7) inset,0 -4px 8px rgba(80,55,10,.45) inset,0 6px 10px rgba(60,40,5,.35),0 14px 22px -6px rgba(60,40,5,.35);text-shadow:0 1px 0 rgba(255,240,200,.8);border:2px solid #b8913f}
+.yr small{text-align:center;margin-top:8px}
+.med{position:absolute;right:14px;top:14px;width:62px;height:62px;border-radius:50%;z-index:3;
+background:radial-gradient(circle at 35% 28%,#ffffff 0%,#e9edf5 35%,#b9c3d6 75%,#8995ad 100%);
+box-shadow:0 2px 0 #fff inset,0 -3px 6px rgba(20,40,75,.35) inset,0 4px 8px rgba(20,40,75,.35);display:flex;align-items:center;justify-content:center}
+.box.key .med{background:radial-gradient(circle at 35% 28%,#fff4d2 0%,#e8c97c 35%,#b58d3e 75%,#7d5d22 100%);box-shadow:0 2px 0 rgba(255,255,255,.7) inset,0 -3px 6px rgba(70,45,5,.5) inset,0 5px 10px rgba(0,0,0,.45)}
+.med svg{width:38px;height:38px;filter:drop-shadow(0 1px 0 rgba(255,255,255,.6)) drop-shadow(0 -1px 0 rgba(0,0,0,.25))}
+.box.small{padding-right:78px}
+.box.small .med{width:52px;height:52px;top:10px}.box.small .med svg{width:31px;height:31px}
+.box.big .med{width:84px;height:84px}.box.big .med svg{width:52px;height:52px}
+.box.big{padding-right:110px}
+#nglg .med{width:120px;height:120px;right:26px;top:22px}#nglg .med svg{width:76px;height:76px}
+.irr{box-shadow:0 2px 0 #fff inset,0 6px 14px rgba(179,18,31,.25)}
+.lodges span{background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.04));box-shadow:0 1px 0 rgba(255,255,255,.2) inset,0 4px 8px rgba(0,0,0,.35)}
+.recog{box-shadow:0 1px 0 #fff inset,0 10px 24px rgba(0,0,0,.35)}
+.spine span.n{background:linear-gradient(180deg,#fff,#f3ecdc);box-shadow:0 1px 0 #fff inset,0 3px 6px rgba(20,40,75,.18)}
+h1{text-shadow:0 1px 0 #fff,0 3px 6px rgba(20,40,75,.18)}
+
+html,body{width:auto}
+body{min-width:0;overflow-x:hidden}
+#stage{width:1800px;transform-origin:top left;margin:0 auto}
+#outer{position:relative;overflow:hidden}
+.langbar{position:sticky;top:0;z-index:50;display:flex;justify-content:center;gap:10px;padding:12px;background:rgba(20,40,75,.94);backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.langbar button{font:700 15px "Source Sans 3",sans-serif;letter-spacing:1px;color:#e8d3a2;background:transparent;border:1.5px solid rgba(201,165,92,.6);border-radius:22px;padding:7px 18px;cursor:pointer}
+.langbar button[aria-pressed="true"]{background:linear-gradient(180deg,#e2c27a,#b58d3e);color:#14284b;border-color:#e2c27a}
+.langbar button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+html[lang="el"] .t, html[lang="el"] h1, html[lang="el"] .lh, html[lang="el"] .motto, html[lang="el"] .recog h4, html[lang="el"] .lodges span, html[lang="el"] .coin{font-family:"Cardo","GFS Baskerville","Crimson Text",serif}
+@media print{.langbar{display:none}}
+</style></head>
+<body>
+<nav class="langbar" aria-label="Language">
+  <button data-l="el">ΕΛΛΗΝΙΚΑ</button><button data-l="en">ENGLISH</button><button data-l="es">ESPAÑOL</button>
+</nav>
+<div id="outer"><div id="stage"><div class="wrap" id="wrap"><div id="content"></div>
+<svg id="links"><defs><filter id="sh" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#0d1c36" flood-opacity=".35"/></filter>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14284b"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8823a"/></marker>
+<marker id="aq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8f99"/></marker>
+</defs><g id="lg"></g></svg>
+</div></div></div>
+
+<template id="t-en">
+<header>
+  <div class="eyebrow">An Educational Lineage Chart</div>
+  <h1>The Masonic Roots of the National Grand Lodge of Greece</h1>
+  <div class="sub">From the first Grand Lodge in London (1717) and the United Grand Lodge of England (1813) to Athens (1986)</div>
+  <div class="spine">
+    <span class="n">London 1717</span><span class="a">→</span><span class="n">Paris 1732 / 1773</span><span class="a">→</span><span class="n">Milan 1805 · Turin 1859</span><span class="a">→</span><span class="n">Athens 1863 / 1867</span><span class="a">→</span><span class="n">Grand Lodge of Greece 1936</span><span class="a">→</span><span class="n">NGLG 1986</span>
+  </div>
+</header>
+
+<div class="lanes">
+  <div></div>
+  <div class="lh e">England &amp; the Home Grand Lodges<small>THE SOURCE</small></div>
+  <div class="lh c">Continental Transmission<small>FRANCE · ITALY</small></div>
+  <div class="lh g">Greece<small>IONIAN ISLANDS · ATHENS</small></div>
+
+  <!-- ERA 1 -->
+  <div class="yr"><div class="coin">1717</div><small>–1751</small></div>
+  <div class="cell e">
+    <div class="box key" id="pgl"><div class="date">24 June 1717 · London</div><div class="t">Premier Grand Lodge of England <span style="font-weight:400">(“Moderns”)</span></div><div class="d">Four London lodges meet at the <b>Goose &amp; Gridiron</b> tavern; <b>Anthony Sayer</b> elected first Grand Master — the world’s first Grand Lodge.</div></div>
+    <div class="box small" id="irsc"><div class="date">1725 · 1736</div><div class="t">Grand Lodges of Ireland &amp; Scotland</div><div class="d">With England, the three “Home Grand Lodges”.</div></div>
+  </div>
+  <div class="cell c">
+    <div class="box" id="paris"><div class="date">c.1725 · patent 1732 · Paris</div><div class="t">“Saint-Thomas au Louis d’Argent”</div><div class="d">First lodge in Paris, formed by English exiles; receives a patent from the <b>Grand Lodge of London</b> in 1732.</div></div>
+    <div class="box" id="gldf"><div class="date">24 June 1738</div><div class="t">First Grande Loge de France</div><div class="d"><b>Duc d’Antin</b> elected first French Grand Master; ritual follows the English Premier Grand Lodge.</div></div>
+  </div>
+  <div class="cell g"></div>
+
+  <!-- ERA 2 -->
+  <div class="yr"><div class="coin">1751</div><small>–1782</small></div>
+  <div class="cell e">
+    <div class="box" id="ant"><div class="date">17 July 1751 · London</div><div class="t">Antient Grand Lodge <span style="font-weight:400">(“Antients”)</span></div><div class="d">Rival Grand Lodge formed at the Turk’s Head Tavern, largely by Irish and Scottish Masons in London.</div></div>
+  </div>
+  <div class="cell c">
+    <div class="box" id="godf"><div class="date">1773 · Paris</div><div class="t">Grand Orient de France</div><div class="d">Successor body to the first Grande Loge de France.</div></div>
+    <div class="box small" id="verona"><div class="date">18th century · Verona / Padua</div><div class="t">Scottish (Rectified) Grand Lodge of Verona</div><div class="d">Rectified Scottish Rite; President <b>Markos Charvouris</b> of Kefalonia.</div></div>
+  </div>
+  <div class="cell g">
+    <div class="box" id="benef"><div class="date">13 June 1782 · Corfu</div><div class="t">Lodge “La Beneficenza”</div><div class="d">First lodge on Greek soil, warranted from Verona under Venetian rule. Closed when Venice suppressed Freemasonry (1785).</div></div>
+  </div>
+
+  <!-- ERA 3 -->
+  <div class="yr"><div class="coin">1805</div><small>–1843</small></div>
+  <div class="cell e">
+    <div class="box key big" id="ugle"><div class="date">27 December 1813 · Freemasons’ Hall</div><div class="t">United Grand Lodge of England</div><div class="d">Union of <b>Moderns</b> and <b>Antients</b> under two royal brothers: <b>Duke of Sussex</b> (Moderns) and <b>Duke of Kent</b> (Antients). <b>Sussex</b> becomes first Grand Master, 1813–1843.</div></div>
+  </div>
+  <div class="cell c">
+    <div class="box" id="goi"><div class="date">1805 · Milan</div><div class="t">Grand Orient of Italy</div><div class="d">Founded in Napoleonic Italy under French Masonic influence; <b>Eugène de Beauharnais</b> first Grand Master. Suppressed 1814; <b>reconstituted in Turin, 1859</b>.</div></div>
+  </div>
+  <div class="cell g">
+    <div class="box" id="romas"><div class="date">1806–1811 · Corfu</div><div class="t">Bienfaisance-Philogénie Réunies</div><div class="d">Count <b>Dionysios Romas</b> unites the Corfu lodges; in Nov 1811 he obtains charters from the <b>Grand Orient de France</b>.</div></div>
+    <div class="box" id="serene"><div class="date">26 April 1816 · Corfu</div><div class="t">Serene Grand Orient of Greece</div><div class="d">First Greek Grand body. Elects <b>HRH the Duke of Sussex</b>, Grand Master of UGLE, as its Grand Master. Administration lapses c.1843.</div></div>
+  </div>
+
+  <!-- ERA 4 -->
+  <div class="yr"><div class="coin">1859</div><small>–1872</small></div>
+  <div class="cell e">
+    <div class="box small" id="scot"><div class="date">18 October 1869 · Edinburgh</div><div class="t">St Andrew Lodge No. 48</div><div class="d"><b>Dimitrios Rhodocanakis</b> made a Mason under the <b>Grand Lodge of Scotland</b>.</div></div>
+  </div>
+  <div class="cell c"></div>
+  <div class="cell g">
+    <div class="box" id="pan"><div class="date">1863 · Athens</div><div class="t">Lodge “Panellinion”</div><div class="d">Constituted under the <b>Grand Orient of Italy</b>. By 1864 seven lodges work in Greece under Italian authority.</div></div>
+    <div class="box key" id="gog"><div class="date">February 1867 · Athens</div><div class="t">Grand Orient of Greece</div><div class="d">Lodges of Athens, Piraeus, Chalkis, Patras, Syros, Lamia &amp; Argos obtain independence from the Grand Orient of Italy — <b>the origin claimed by the NGLG (7 Feb 1867)</b>. First Grand Master <b>Dimitrios Rhodocanakis</b>, elected July 1872.</div></div>
+  </div>
+
+  <!-- ERA 5 -->
+  <div class="yr"><div class="coin">1936</div><small>–1945</small></div>
+  <div class="cell e"></div>
+  <div class="cell c"></div>
+  <div class="cell g">
+    <div class="box" id="glog"><div class="date">1936 → after WWII</div><div class="t">Grand Lodge of Greece</div><div class="d">Renamed “Grand Orient – Grand Lodge” in 1936; single title <b>“Grand Lodge”</b> after the Second World War.</div><div class="irr"><div class="irr-h">1993 – 1999 · Not regular in UGLE’s eyes</div>UGLE <b>withdrew mutual recognition</b> over irregular practices (political involvement, the obligation, and control by the Supreme Council 33°). In this period the Grand Lodge of Greece was <b>not recognised as regular by UGLE</b>.</div></div>
+  </div>
+
+  <!-- ERA 6 -->
+  <div class="yr" style="padding-top:34px"><div class="coin">1986</div><small>Today</small></div>
+  <div class="cell" style="grid-column:2/5;padding-top:30px">
+    <div class="nglg"><div class="box key big g" id="nglg"><div class="date">7 June 1986 · Athens</div><div class="t">National Grand Lodge of Greece</div><div class="motto">“The only continuous Regular Grand Lodge in Greece”</div><div style="display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:start"><div class="d" style="font-size:19px">Founded by <b>six lodges (c. 250 members)</b> formerly under the Grand Lodge of Greece. First Grand Master <b>Stephanos Paipetis</b>. Inauguration led by <b>RW Bro. William R. J. Eve</b>, Past Grand Deacon of UGLE and first Deputy Grand Master of the NGLG. Today led by <b>MW Bro. Ioannis Benetatos</b>, 14th Grand Master (since 18 May 2024).<div class="lodges-h">The six founding Lodges · 7 June 1986</div><div class="lodges"><span>Palaion Patron Germanos</span><span>Acropolis</span><span>Parthenon</span><span>Omonoia</span><span>Miaoulis</span><span>Pistis</span></div></div><div class="recog"><h4>Key recognitions by the Home Grand Lodges</h4>
+        <table>
+          <tr><td>Grand Lodge of Ireland</td><td>3 Oct 1994</td></tr>
+          <tr><td>Grand Lodge of Scotland</td><td>4 May 1995</td></tr>
+          <tr><td>United Grand Lodge of England <span class="pill">withdrawn 1999</span></td><td>1993/94 – 1999</td></tr>
+          <tr><td>UGLE Grand Lodge News, after meeting of</td><td>8 Sept 1999</td></tr>
+        </table>
+        <div class="d" style="margin-top:8px;font-size:15.5px;color:var(--muted)">NGLG follows UGLE’s <b>Basic Principles for Grand Lodge Recognition</b> (4 Sept 1929) and is recognised by 100+ Grand Lodges worldwide.</div>
+      </div></div></div></div>
+  </div>
+</div>
+
+<div class="legend"><span><i></i>Masonic descent, warrant or union</span><span><i class="p"></i>Direct personal / fraternal link</span><span><i class="q"></i>Continuity of tradition</span></div>
+
+<div class="notes">
+  <div><b>1717.</b> The traditional foundation date, from Anderson’s <i>Constitutions</i> of 1738; some recent historians argue the Grand Lodge took shape c.1721.</div>
+  <div><b>1867–1868.</b> Sources differ: the NGLG gives 7 Feb 1867; other accounts give 16 Feb 1867 for the petition (independence granted c. April 1867) and 1868 for the formal founding.</div>
+  <div><b>Verona → Corfu.</b> The 1782 warrant belongs to the Rectified Scottish Rite tradition (Directory of Lyon), a separate Continental branch from the English–French line.</div>
+  <div><b>UGLE &amp; Greece.</b> UGLE withdrew recognition from the Grand Lodge of Greece in 1993 and restored it in 2000; it recognised the NGLG from 1993/94 until 1999.</div>
+</div>
+<div class="foot">Motto wording from the NGLG Constitution · Sources: nglgreece.org (NGLG Origins &amp; Regularity, 2025) · grandlodge.gr · ugle.org.uk · Phoenixmasonry, “Freemasonry in Greece 1782–2003” · Grand Orient de France · Grande Oriente d’Italia<br>Prepared for the Office of the Grand Chancellor, National Grand Lodge of Greece · December 2026</div>
+
+</template>
+<template id="t-el"><header>
+  <div class="eyebrow">Εκπαιδευτικός Πίνακας Τεκτονικής Καταγωγής</div>
+  <h1>Οι Τεκτονικές Ρίζες της Εθνικής Μεγάλης Στοάς της Ελλάδος</h1>
+  <div class="sub">Από την πρώτη Μεγάλη Στοά στο Λονδίνο (1717) και την United Grand Lodge of England (1813) έως την Αθήνα (1986)</div>
+  <div class="spine">
+    <span class="n">Λονδίνο 1717</span><span class="a">→</span><span class="n">Παρίσι 1732 / 1773</span><span class="a">→</span><span class="n">Μιλάνο 1805 · Τορίνο 1859</span><span class="a">→</span><span class="n">Αθήνα 1863 / 1867</span><span class="a">→</span><span class="n">Μεγάλη Στοά της Ελλάδος 1936</span><span class="a">→</span><span class="n">ΕΜΣΤΕ (NGLG) 1986</span>
+  </div>
+</header>
+
+<div class="lanes">
+  <div></div>
+  <div class="lh e">Αγγλία &amp; οι Home Grand Lodges<small>Η ΠΗΓΗ</small></div>
+  <div class="lh c">Μετάδοση στην Ηπειρωτική Ευρώπη<small>ΓΑΛΛΙΑ · ΙΤΑΛΙΑ</small></div>
+  <div class="lh g">Ελλάδα<small>ΙΟΝΙΑ ΝΗΣΙΑ · ΑΘΗΝΑ</small></div>
+
+  <div class="yr"><div class="coin">1717</div><small>–1751</small></div>
+  <div class="cell e">
+    <div class="box key" id="pgl"><div class="date">24 Ιουνίου 1717 · Λονδίνο</div><div class="t">Premier Grand Lodge of England <span style="font-weight:400">(“Moderns”)</span></div><div class="d">Τέσσερις στοές του Λονδίνου συνέρχονται στην ταβέρνα <b>Goose &amp; Gridiron</b>· ο <b>Anthony Sayer</b> εκλέγεται πρώτος Grand Master (Μεγάλος Διδάσκαλος) — η πρώτη Μεγάλη Στοά στον κόσμο.</div></div>
+    <div class="box small" id="irsc"><div class="date">1725 · 1736</div><div class="t">Grand Lodges of Ireland &amp; Scotland</div><div class="d">Μαζί με την Αγγλία, οι τρεις “Home Grand Lodges”.</div></div>
+  </div>
+  <div class="cell c">
+    <div class="box" id="paris"><div class="date">περ. 1725 · patent 1732 · Παρίσι</div><div class="t">“Saint-Thomas au Louis d’Argent”</div><div class="d">Πρώτη στοά στο Παρίσι, από Άγγλους εξόριστους· λαμβάνει patent (άδεια λειτουργίας) από τη <b>Grand Lodge of London</b> το 1732.</div></div>
+    <div class="box" id="gldf"><div class="date">24 Ιουνίου 1738</div><div class="t">Πρώτη Grande Loge de France</div><div class="d">Ο <b>Duc d’Antin</b> εκλέγεται πρώτος Γάλλος Grand Master· το τυπικό ακολουθεί την αγγλική Premier Grand Lodge.</div></div>
+  </div>
+  <div class="cell g"></div>
+
+  <div class="yr"><div class="coin">1751</div><small>–1782</small></div>
+  <div class="cell e">
+    <div class="box" id="ant"><div class="date">17 Ιουλίου 1751 · Λονδίνο</div><div class="t">Antient Grand Lodge <span style="font-weight:400">(“Antients”)</span></div><div class="d">Αντίπαλη Μεγάλη Στοά στην Turk’s Head Tavern, κυρίως από Ιρλανδούς και Σκωτσέζους Τέκτονες του Λονδίνου.</div></div>
+  </div>
+  <div class="cell c">
+    <div class="box" id="godf"><div class="date">1773 · Παρίσι</div><div class="t">Grand Orient de France</div><div class="d">Διάδοχος σώμα της πρώτης Grande Loge de France.</div></div>
+    <div class="box small" id="verona"><div class="date">18ος αιώνας · Βερόνα / Πάδοβα</div><div class="t">Scottish (Rectified) Grand Lodge of Verona</div><div class="d">Rectified Scottish Rite (Αναθεωρημένος Σκωτικός Τύπος)· Πρόεδρος ο Κεφαλλονίτης <b>Μάρκος Χαρβούρης</b>.</div></div>
+  </div>
+  <div class="cell g">
+    <div class="box" id="benef"><div class="date">13 Ιουνίου 1782 · Κέρκυρα</div><div class="t">Στοά “La Beneficenza”</div><div class="d">Η πρώτη στοά σε ελληνικό έδαφος, με warrant (ιδρυτικό δίπλωμα) από τη Βερόνα, επί Ενετοκρατίας. Έκλεισε όταν η Βενετία απαγόρευσε τον Τεκτονισμό (1785).</div></div>
+  </div>
+
+  <div class="yr"><div class="coin">1805</div><small>–1843</small></div>
+  <div class="cell e">
+    <div class="box key big" id="ugle"><div class="date">27 Δεκεμβρίου 1813 · Freemasons’ Hall</div><div class="t">United Grand Lodge of England</div><div class="d">Ένωση <b>Moderns</b> και <b>Antients</b> υπό δύο βασιλικούς αδελφούς: <b>Duke of Sussex</b> (Moderns) και <b>Duke of Kent</b> (Antients). Ο <b>Sussex</b> γίνεται ο πρώτος Grand Master, 1813–1843.</div></div>
+  </div>
+  <div class="cell c">
+    <div class="box" id="goi"><div class="date">1805 · Μιλάνο</div><div class="t">Grande Oriente d’Italia</div><div class="d">Ιδρύθηκε στη Ναπολεόντεια Ιταλία υπό γαλλική τεκτονική επιρροή· πρώτος Grand Master ο <b>Eugène de Beauharnais</b>. Καταργήθηκε το 1814· <b>ανασυστάθηκε στο Τορίνο το 1859</b>.</div></div>
+  </div>
+  <div class="cell g">
+    <div class="box" id="romas"><div class="date">1806–1811 · Κέρκυρα</div><div class="t">Bienfaisance-Philogénie Réunies</div><div class="d">Ο Κόμης <b>Διονύσιος Ρώμας</b> ενώνει τις στοές της Κέρκυρας· τον Νοέμβριο 1811 λαμβάνει charters (ιδρυτικά διπλώματα) από το <b>Grand Orient de France</b>.</div></div>
+    <div class="box" id="serene"><div class="date">26 Απριλίου 1816 · Κέρκυρα</div><div class="t">Γαληνοτάτη Μεγάλη Ανατολή της Ελλάδος</div><div class="d">Το πρώτο ελληνικό Μεγάλο σώμα (Serene Grand Orient of Greece). Εκλέγει Grand Master τον <b>HRH Duke of Sussex</b>, Grand Master της UGLE. Η διοίκηση παύει περ. 1843.</div></div>
+  </div>
+
+  <div class="yr"><div class="coin">1859</div><small>–1872</small></div>
+  <div class="cell e">
+    <div class="box small" id="scot"><div class="date">18 Οκτωβρίου 1869 · Εδιμβούργο</div><div class="t">St Andrew Lodge No. 48</div><div class="d">Ο <b>Δημήτριος Ροδοκανάκης</b> μυείται υπό τη <b>Grand Lodge of Scotland</b>.</div></div>
+  </div>
+  <div class="cell c"></div>
+  <div class="cell g">
+    <div class="box" id="pan"><div class="date">1863 · Αθήνα</div><div class="t">Στοά “Πανελλήνιον”</div><div class="d">Ιδρύεται υπό το <b>Grande Oriente d’Italia</b>. Έως το 1864 επτά στοές εργάζονται στην Ελλάδα υπό ιταλική αιγίδα.</div></div>
+    <div class="box key" id="gog"><div class="date">Φεβρουάριος 1867 · Αθήνα</div><div class="t">Μεγάλη Ανατολή της Ελλάδος</div><div class="d">Οι στοές Αθήνας, Πειραιά, Χαλκίδας, Πάτρας, Σύρου, Λαμίας &amp; Άργους αποκτούν ανεξαρτησία από το Grande Oriente d’Italia — <b>η καταγωγή που επικαλείται η ΕΜΣΤΕ (7 Φεβ 1867)</b>. Πρώτος Grand Master ο <b>Δημήτριος Ροδοκανάκης</b>, εκλογή Ιούλιος 1872.</div></div>
+  </div>
+
+  <div class="yr"><div class="coin">1936</div><small>–1945</small></div>
+  <div class="cell e"></div>
+  <div class="cell c"></div>
+  <div class="cell g">
+    <div class="box" id="glog"><div class="date">1936 → μετά τον Β΄ Π.Π.</div><div class="t">Μεγάλη Στοά της Ελλάδος</div><div class="d">Μετονομάζεται «Μεγάλη Ανατολή – Μεγάλη Στοά» το 1936· μόνο <b>«Μεγάλη Στοά»</b> μετά τον Β΄ Παγκόσμιο Πόλεμο.</div><div class="irr"><div class="irr-h">1993 – 1999 · Μη κανονική κατά την UGLE</div>Η UGLE <b>ανακάλεσε την αμοιβαία αναγνώριση</b> λόγω μη κανονικών πρακτικών (πολιτική ανάμειξη, ο όρκος, και έλεγχος από το Supreme Council 33°). Την περίοδο αυτή η Μεγάλη Στοά της Ελλάδος <b>δεν αναγνωριζόταν ως Regular (κανονική) από την UGLE</b>.</div></div>
+  </div>
+
+  <div class="yr" style="padding-top:34px"><div class="coin">1986</div><small>Σήμερα</small></div>
+  <div class="cell" style="grid-column:2/5;padding-top:30px">
+    <div class="nglg"><div class="box key big g" id="nglg"><div class="date">7 Ιουνίου 1986 · Αθήνα</div><div class="t">Εθνική Μεγάλη Στοά της Ελλάδος <span style="font-weight:400;font-size:24px">(National Grand Lodge of Greece)</span></div><div class="motto">“The only continuous Regular Grand Lodge in Greece”</div><div style="display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:start"><div class="d" style="font-size:19px">Ιδρύθηκε από <b>έξι στοές (περ. 250 μέλη)</b> που ανήκαν πριν στη Μεγάλη Στοά της Ελλάδος. Πρώτος Grand Master ο <b>Στέφανος Παϊπέτης</b>. Την εγκατάσταση διηύθυνε ο <b>RW Bro. William R. J. Eve</b>, Past Grand Deacon (τ. Μέγας Διάκονος) της UGLE και πρώτος Deputy Grand Master της ΕΜΣΤΕ. Σήμερα προΐσταται ο <b>MW Bro. Ιωάννης Μπενετάτος</b>, 14ος Grand Master (από 18 Μαΐου 2024).<div class="lodges-h">Οι έξι ιδρυτικές Στοές · 7 Ιουνίου 1986</div><div class="lodges"><span>Παλαιών Πατρών Γερμανός</span><span>Ακρόπολις</span><span>Παρθενών</span><span>Ομόνοια</span><span>Μιαούλης</span><span>Πίστις</span></div></div><div class="recog"><h4>Βασικές αναγνωρίσεις από τις Home Grand Lodges</h4>
+        <table>
+          <tr><td>Grand Lodge of Ireland</td><td>3 Οκτ 1994</td></tr>
+          <tr><td>Grand Lodge of Scotland</td><td>4 Μαΐου 1995</td></tr>
+          <tr><td>United Grand Lodge of England <span class="pill">ανάκληση 1999</span></td><td>1993/94 – 1999</td></tr>
+          <tr><td>UGLE Grand Lodge News, μετά τη συνεδρίαση της</td><td>8 Σεπ 1999</td></tr>
+        </table>
+        <div class="d" style="margin-top:8px;font-size:15.5px;color:var(--muted)">Η ΕΜΣΤΕ ακολουθεί τις <b>Basic Principles for Grand Lodge Recognition</b> της UGLE (4 Σεπ 1929) και αναγνωρίζεται από 100+ Μεγάλες Στοές παγκοσμίως.</div>
+      </div></div></div></div>
+  </div>
+</div>
+
+<div class="legend"><span><i></i>Τεκτονική καταγωγή, warrant ή ένωση</span><span><i class="p"></i>Άμεσος προσωπικός / αδελφικός δεσμός</span><span><i class="q"></i>Συνέχεια παράδοσης</span></div>
+
+<div class="notes">
+  <div><b>1717.</b> Η παραδοσιακή ημερομηνία ίδρυσης, από τα <i>Constitutions</i> του Anderson (1738)· ορισμένοι σύγχρονοι ιστορικοί υποστηρίζουν ότι η Μεγάλη Στοά διαμορφώθηκε περ. 1721.</div>
+  <div><b>1867–1868.</b> Οι πηγές διαφέρουν: η ΕΜΣΤΕ αναφέρει 7 Φεβ 1867· άλλες πηγές 16 Φεβ 1867 για το αίτημα (ανεξαρτησία περ. Απρίλιο 1867) και 1868 για την επίσημη ίδρυση.</div>
+  <div><b>Βερόνα → Κέρκυρα.</b> Το warrant του 1782 ανήκει στην παράδοση του Rectified Scottish Rite (Directory of Lyon), ξεχωριστό ηπειρωτικό κλάδο από τη γραμμή Αγγλίας–Γαλλίας.</div>
+  <div><b>UGLE &amp; Ελλάδα.</b> Η UGLE ανακάλεσε την αναγνώριση της Μεγάλης Στοάς της Ελλάδος το 1993 και την αποκατέστησε το 2000· αναγνώριζε την ΕΜΣΤΕ από το 1993/94 έως το 1999.</div>
+</div>
+<div class="foot">Η φράση-σύνθημα από το Σύνταγμα της ΕΜΣΤΕ · Πηγές: nglgreece.org (NGLG Origins &amp; Regularity, 2025) · grandlodge.gr · ugle.org.uk · Phoenixmasonry, “Freemasonry in Greece 1782–2003” · Grand Orient de France · Grande Oriente d’Italia<br>Εκπονήθηκε για το Γραφείο του Μεγάλου Καγκελαρίου, Εθνική Μεγάλη Στοά της Ελλάδος · Δεκέμβριος 2026</div>
+
+</template>
+<template id="t-es"><header>
+  <div class="eyebrow">Cuadro Educativo de Linaje Masónico</div>
+  <h1>Las Raíces Masónicas de la National Grand Lodge of Greece</h1>
+  <div class="sub">Desde la primera Gran Logia en Londres (1717) y la United Grand Lodge of England (1813) hasta Atenas (1986)</div>
+  <div class="spine">
+    <span class="n">Londres 1717</span><span class="a">→</span><span class="n">París 1732 / 1773</span><span class="a">→</span><span class="n">Milán 1805 · Turín 1859</span><span class="a">→</span><span class="n">Atenas 1863 / 1867</span><span class="a">→</span><span class="n">Grand Lodge of Greece 1936</span><span class="a">→</span><span class="n">NGLG 1986</span>
+  </div>
+</header>
+
+<div class="lanes">
+  <div></div>
+  <div class="lh e">Inglaterra y las Home Grand Lodges<small>EL ORIGEN</small></div>
+  <div class="lh c">Transmisión Continental<small>FRANCIA · ITALIA</small></div>
+  <div class="lh g">Grecia<small>ISLAS JÓNICAS · ATENAS</small></div>
+
+  <div class="yr"><div class="coin">1717</div><small>–1751</small></div>
+  <div class="cell e">
+    <div class="box key" id="pgl"><div class="date">24 de junio de 1717 · Londres</div><div class="t">Premier Grand Lodge of England <span style="font-weight:400">(“Moderns”)</span></div><div class="d">Cuatro logias de Londres se reúnen en la taberna <b>Goose &amp; Gridiron</b>; <b>Anthony Sayer</b> es elegido primer Grand Master (Gran Maestro) — la primera Gran Logia del mundo.</div></div>
+    <div class="box small" id="irsc"><div class="date">1725 · 1736</div><div class="t">Grand Lodges of Ireland &amp; Scotland</div><div class="d">Junto con Inglaterra, las tres “Home Grand Lodges”.</div></div>
+  </div>
+  <div class="cell c">
+    <div class="box" id="paris"><div class="date">c. 1725 · patent 1732 · París</div><div class="t">“Saint-Thomas au Louis d’Argent”</div><div class="d">Primera logia de París, fundada por exiliados ingleses; recibe una patent (patente) de la <b>Grand Lodge of London</b> en 1732.</div></div>
+    <div class="box" id="gldf"><div class="date">24 de junio de 1738</div><div class="t">Primera Grande Loge de France</div><div class="d">El <b>Duc d’Antin</b> es elegido primer Grand Master francés; el ritual sigue a la Premier Grand Lodge inglesa.</div></div>
+  </div>
+  <div class="cell g"></div>
+
+  <div class="yr"><div class="coin">1751</div><small>–1782</small></div>
+  <div class="cell e">
+    <div class="box" id="ant"><div class="date">17 de julio de 1751 · Londres</div><div class="t">Antient Grand Lodge <span style="font-weight:400">(“Antients”)</span></div><div class="d">Gran Logia rival formada en la Turk’s Head Tavern, principalmente por masones irlandeses y escoceses residentes en Londres.</div></div>
+  </div>
+  <div class="cell c">
+    <div class="box" id="godf"><div class="date">1773 · París</div><div class="t">Grand Orient de France</div><div class="d">Cuerpo sucesor de la primera Grande Loge de France.</div></div>
+    <div class="box small" id="verona"><div class="date">Siglo XVIII · Verona / Padua</div><div class="t">Scottish (Rectified) Grand Lodge of Verona</div><div class="d">Rectified Scottish Rite (Rito Escocés Rectificado); presidente <b>Markos Charvouris</b>, de Cefalonia.</div></div>
+  </div>
+  <div class="cell g">
+    <div class="box" id="benef"><div class="date">13 de junio de 1782 · Corfú</div><div class="t">Logia “La Beneficenza”</div><div class="d">Primera logia en suelo griego, con warrant (carta patente) de Verona bajo dominio veneciano. Cerrada cuando Venecia prohibió la Masonería (1785).</div></div>
+  </div>
+
+  <div class="yr"><div class="coin">1805</div><small>–1843</small></div>
+  <div class="cell e">
+    <div class="box key big" id="ugle"><div class="date">27 de diciembre de 1813 · Freemasons’ Hall</div><div class="t">United Grand Lodge of England</div><div class="d">Unión de <b>Moderns</b> y <b>Antients</b> bajo dos hermanos reales: el <b>Duke of Sussex</b> (Moderns) y el <b>Duke of Kent</b> (Antients). <b>Sussex</b> es el primer Grand Master, 1813–1843.</div></div>
+  </div>
+  <div class="cell c">
+    <div class="box" id="goi"><div class="date">1805 · Milán</div><div class="t">Grande Oriente d’Italia</div><div class="d">Fundado en la Italia napoleónica bajo influencia masónica francesa; primer Grand Master <b>Eugène de Beauharnais</b>. Suprimido en 1814; <b>reconstituido en Turín en 1859</b>.</div></div>
+  </div>
+  <div class="cell g">
+    <div class="box" id="romas"><div class="date">1806–1811 · Corfú</div><div class="t">Bienfaisance-Philogénie Réunies</div><div class="d">El conde <b>Dionysios Romas</b> une las logias de Corfú; en noviembre de 1811 obtiene charters (cartas constitutivas) del <b>Grand Orient de France</b>.</div></div>
+    <div class="box" id="serene"><div class="date">26 de abril de 1816 · Corfú</div><div class="t">Serene Grand Orient of Greece</div><div class="d">Primer Gran Cuerpo griego (Serenísimo Gran Oriente de Grecia). Elige Grand Master a <b>HRH the Duke of Sussex</b>, Grand Master de la UGLE. Su administración cesa c. 1843.</div></div>
+  </div>
+
+  <div class="yr"><div class="coin">1859</div><small>–1872</small></div>
+  <div class="cell e">
+    <div class="box small" id="scot"><div class="date">18 de octubre de 1869 · Edimburgo</div><div class="t">St Andrew Lodge No. 48</div><div class="d"><b>Dimitrios Rhodocanakis</b> es iniciado bajo la <b>Grand Lodge of Scotland</b>.</div></div>
+  </div>
+  <div class="cell c"></div>
+  <div class="cell g">
+    <div class="box" id="pan"><div class="date">1863 · Atenas</div><div class="t">Logia “Panellinion”</div><div class="d">Constituida bajo el <b>Grande Oriente d’Italia</b>. Hacia 1864 siete logias trabajan en Grecia bajo autoridad italiana.</div></div>
+    <div class="box key" id="gog"><div class="date">Febrero de 1867 · Atenas</div><div class="t">Grand Orient of Greece</div><div class="d">Las logias de Atenas, El Pireo, Calcis, Patras, Siros, Lamía y Argos obtienen su independencia del Grande Oriente d’Italia — <b>el origen que reivindica la NGLG (7 feb 1867)</b>. Primer Grand Master <b>Dimitrios Rhodocanakis</b>, elegido en julio de 1872.</div></div>
+  </div>
+
+  <div class="yr"><div class="coin">1936</div><small>–1945</small></div>
+  <div class="cell e"></div>
+  <div class="cell c"></div>
+  <div class="cell g">
+    <div class="box" id="glog"><div class="date">1936 → tras la II Guerra Mundial</div><div class="t">Grand Lodge of Greece</div><div class="d">Renombrada “Grand Orient – Grand Lodge” en 1936; solo <b>“Grand Lodge”</b> tras la Segunda Guerra Mundial.</div><div class="irr"><div class="irr-h">1993 – 1999 · No Regular para la UGLE</div>La UGLE <b>retiró el reconocimiento mutuo</b> por prácticas irregulares (implicación política, la obligación y el control por el Supreme Council 33°). En este período la Grand Lodge of Greece <b>no fue reconocida como Regular (regular) por la UGLE</b>.</div></div>
+  </div>
+
+  <div class="yr" style="padding-top:34px"><div class="coin">1986</div><small>Hoy</small></div>
+  <div class="cell" style="grid-column:2/5;padding-top:30px">
+    <div class="nglg"><div class="box key big g" id="nglg"><div class="date">7 de junio de 1986 · Atenas</div><div class="t">National Grand Lodge of Greece <span style="font-weight:400;font-size:24px">(Gran Logia Nacional de Grecia)</span></div><div class="motto">“The only continuous Regular Grand Lodge in Greece”</div><div style="display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:start"><div class="d" style="font-size:19px">Fundada por <b>seis logias (c. 250 miembros)</b> procedentes de la Grand Lodge of Greece. Primer Grand Master <b>Stephanos Paipetis</b>. La instalación fue dirigida por <b>RW Bro. William R. J. Eve</b>, Past Grand Deacon de la UGLE y primer Deputy Grand Master de la NGLG. Hoy la preside <b>MW Bro. Ioannis Benetatos</b>, 14.º Grand Master (desde el 18 de mayo de 2024).<div class="lodges-h">Las seis Logias fundadoras · 7 de junio de 1986</div><div class="lodges"><span>Palaion Patron Germanos</span><span>Acropolis</span><span>Parthenon</span><span>Omonoia</span><span>Miaoulis</span><span>Pistis</span></div></div><div class="recog"><h4>Reconocimientos clave de las Home Grand Lodges</h4>
+        <table>
+          <tr><td>Grand Lodge of Ireland</td><td>3 oct 1994</td></tr>
+          <tr><td>Grand Lodge of Scotland</td><td>4 may 1995</td></tr>
+          <tr><td>United Grand Lodge of England <span class="pill">retirado 1999</span></td><td>1993/94 – 1999</td></tr>
+          <tr><td>UGLE Grand Lodge News, tras la sesión del</td><td>8 sep 1999</td></tr>
+        </table>
+        <div class="d" style="margin-top:8px;font-size:15.5px;color:var(--muted)">La NGLG sigue los <b>Basic Principles for Grand Lodge Recognition</b> de la UGLE (4 sep 1929) y está reconocida por más de 100 Grandes Logias en el mundo.</div>
+      </div></div></div></div>
+  </div>
+</div>
+
+<div class="legend"><span><i></i>Filiación masónica, warrant o unión</span><span><i class="p"></i>Vínculo personal / fraternal directo</span><span><i class="q"></i>Continuidad de la tradición</span></div>
+
+<div class="notes">
+  <div><b>1717.</b> Fecha de fundación tradicional, según las <i>Constitutions</i> de Anderson (1738); algunos historiadores recientes sostienen que la Gran Logia tomó forma c. 1721.</div>
+  <div><b>1867–1868.</b> Las fuentes difieren: la NGLG indica el 7 feb 1867; otras fuentes dan el 16 feb 1867 para la petición (independencia c. abril 1867) y 1868 para la fundación formal.</div>
+  <div><b>Verona → Corfú.</b> El warrant de 1782 pertenece a la tradición del Rectified Scottish Rite (Directory of Lyon), una rama continental distinta de la línea inglesa–francesa.</div>
+  <div><b>UGLE y Grecia.</b> La UGLE retiró el reconocimiento a la Grand Lodge of Greece en 1993 y lo restableció en 2000; reconoció a la NGLG de 1993/94 a 1999.</div>
+</div>
+<div class="foot">Lema según la Constitución de la NGLG · Fuentes: nglgreece.org (NGLG Origins &amp; Regularity, 2025) · grandlodge.gr · ugle.org.uk · Phoenixmasonry, “Freemasonry in Greece 1782–2003” · Grand Orient de France · Grande Oriente d’Italia<br>Preparado para la Oficina del Gran Canciller, National Grand Lodge of Greece · Diciembre 2026</div>
+</template>
+
+<script>
+
+
+const C='currentColor';
+const IC={
+ mug:'<path d="M10 14h22v26a6 6 0 0 1-6 6H16a6 6 0 0 1-6-6z" fill="C"/><path d="M32 20h5a6 6 0 0 1 0 12h-5" fill="none" stroke="C" stroke-width="4"/><path d="M10 14c0-5 4-7 8-6 2-4 8-4 10 0 4-1 6 2 4 6z" fill="C" opacity=".55"/>',
+ crown:'<path d="M6 36 4 14l11 9 9-15 9 15 11-9-2 22z" fill="C"/><rect x="6" y="38" width="36" height="6" rx="2" fill="C"/><circle cx="4" cy="12" r="3" fill="C"/><circle cx="24" cy="6" r="3" fill="C"/><circle cx="44" cy="12" r="3" fill="C"/>',
+ shield:'<path d="M24 4 42 10v14c0 11-8 18-18 22C14 42 6 35 6 24V10z" fill="C"/><path d="M24 12v26M14 22h20" stroke="#fff" stroke-width="3" opacity=".8"/>',
+ saltire:'<path d="M24 4 42 10v14c0 11-8 18-18 22C14 42 6 35 6 24V10z" fill="C"/><path d="M12 12l24 24M36 12 12 36" stroke="#fff" stroke-width="4" opacity=".9"/>',
+ columns:'<path d="M4 14 24 4l20 10z" fill="C"/><rect x="6" y="16" width="36" height="3" fill="C"/><rect x="9" y="21" width="5" height="18" fill="C"/><rect x="21.5" y="21" width="5" height="18" fill="C"/><rect x="34" y="21" width="5" height="18" fill="C"/><rect x="4" y="40" width="40" height="4" fill="C"/>',
+ fleur:'<path d="M24 4c-5 6-5 14 0 22 5-8 5-16 0-22z" fill="C"/><path d="M22 26c-6-1-14-4-16-12 6 0 12 4 14 10zM26 26c6-1 14-4 16-12-6 0-12 4-14 10z" fill="C"/><rect x="13" y="27" width="22" height="4" rx="2" fill="C"/><path d="M24 31v12M20 43c2-3 6-3 8 0" stroke="C" stroke-width="3" fill="none"/>',
+ star:'<path d="M24 3l5.6 13.4L44 18l-11 9.6L36.4 42 24 34.4 11.6 42 15 27.6 4 18l14.4-1.6z" fill="C"/>',
+ sun:'<circle cx="24" cy="24" r="9" fill="C"/><g stroke="C" stroke-width="3" stroke-linecap="round"><path d="M24 4v7M24 37v7M4 24h7M37 24h7M10 10l5 5M33 33l5 5M38 10l-5 5M15 33l-5 5"/></g>',
+ arch:'<path d="M6 44V22a18 18 0 0 1 36 0v22h-9V24a9 9 0 0 0-18 0v20z" fill="C"/><rect x="21" y="3" width="6" height="7" fill="C"/>',
+ scroll:'<path d="M12 8h26v28a6 6 0 0 1-6 6H10a6 6 0 0 0 6-6V12a4 4 0 0 0-4-4z" fill="C"/><path d="M18 16h14M18 22h14M18 28h10" stroke="#fff" stroke-width="2.5" opacity=".85"/><circle cx="10" cy="12" r="4" fill="C"/>',
+ rings:'<circle cx="17" cy="24" r="11" fill="none" stroke="C" stroke-width="5"/><circle cx="31" cy="24" r="11" fill="none" stroke="C" stroke-width="5"/>',
+ lighthouse:'<path d="M18 16h12l3 28H15z" fill="C"/><rect x="17" y="9" width="14" height="6" fill="C"/><path d="M24 2l6 6H18z" fill="C"/><path d="M4 10l12 2M44 10l-12 2" stroke="C" stroke-width="2.5" opacity=".6"/><path d="M17 24h14M16 33h16" stroke="#fff" stroke-width="2.5" opacity=".7"/>',
+ temple:'<path d="M3 15 24 5l21 10z" fill="C"/><rect x="5" y="17" width="38" height="3" fill="C"/><g fill="C"><rect x="7" y="22" width="4" height="16"/><rect x="15" y="22" width="4" height="16"/><rect x="22" y="22" width="4" height="16"/><rect x="29" y="22" width="4" height="16"/><rect x="37" y="22" width="4" height="16"/></g><rect x="3" y="39" width="42" height="5" fill="C"/>',
+ sqc:'<g fill="none" stroke="C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5 9 38M24 5l15 33"/><path d="M8 26 24 42 40 26"/></g><circle cx="24" cy="5" r="3.5" fill="C"/>',
+ laurel:'<g fill="C"><path d="M24 44C12 38 8 26 10 10"/></g><g fill="none" stroke="C" stroke-width="3"><path d="M24 44C12 38 8 26 10 10M24 44c12-6 16-18 14-34"/></g><g fill="C"><ellipse cx="9" cy="16" rx="3" ry="6" transform="rotate(-20 9 16)"/><ellipse cx="11" cy="27" rx="3" ry="6" transform="rotate(-40 11 27)"/><ellipse cx="17" cy="37" rx="3" ry="6" transform="rotate(-60 17 37)"/><ellipse cx="39" cy="16" rx="3" ry="6" transform="rotate(20 39 16)"/><ellipse cx="37" cy="27" rx="3" ry="6" transform="rotate(40 37 27)"/><ellipse cx="31" cy="37" rx="3" ry="6" transform="rotate(60 31 37)"/></g><circle cx="24" cy="22" r="6" fill="C"/>'
+};
+const MAP={pgl:'mug',irsc:'shield',paris:'columns',gldf:'fleur',ant:'scroll',godf:'star',verona:'arch',benef:'lighthouse',ugle:'crown',goi:'star',romas:'rings',serene:'sun',scot:'saltire',pan:'columns',gog:'laurel',glog:'temple',nglg:'sqc'};
+function addIcons(){for(const [id,k] of Object.entries(MAP)){const b=document.getElementById(id);const m=document.createElement('div');m.className='med';
+ const key=b.classList.contains('key');const col=key?'#3b2a08':'#1f3a66';
+ m.innerHTML=`<svg viewBox="0 0 48 48" style="color:${col}">${IC[k].replaceAll('"C"','"currentColor"')}</svg>`;b.appendChild(m);}}
+
+
+const LBL={
+ en:{patent:'patent 1732',fr:'French',w82:'warrant 1782',ch:'charters 1811',sus:'Duke of Sussex · GM',w63:'warrant 1863',rho:'Rhodocanakis · 1st GM',six:'six lodges · 1986',eve:'W. R. J. Eve, PGD UGLE'},
+ el:{patent:'patent 1732',fr:'Γαλλία',w82:'warrant 1782',ch:'charters 1811',sus:'Duke of Sussex · Grand Master',w63:'warrant 1863',rho:'Ροδοκανάκης · 1ος Grand Master',six:'έξι στοές · 1986',eve:'W. R. J. Eve, PGD UGLE'},
+ es:{patent:'patent 1732',fr:'Francia',w82:'warrant 1782',ch:'charters 1811',sus:'Duke of Sussex · Grand Master',w63:'warrant 1863',rho:'Rhodocanakis · 1.er Grand Master',six:'seis logias · 1986',eve:'W. R. J. Eve, PGD UGLE'}};
+const W=document.getElementById('wrap'),S=document.getElementById('links'),G=document.getElementById('lg');
+function r(id){let e=document.getElementById(id),x=0,y=0;const w=e.offsetWidth,h=e.offsetHeight;
+ while(e&&e!==W){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent;}
+ return{l:x,t:y,r:x+w,b:y+h};}
+function pt(b,s,f){f=f??.5;if(s=='b')return[b.l+(b.r-b.l)*f,b.b];if(s=='t')return[b.l+(b.r-b.l)*f,b.t];if(s=='l')return[b.l,b.t+(b.b-b.t)*f];return[b.r,b.t+(b.b-b.t)*f]}
+const NS='http://www.w3.org/2000/svg';
+function link(a,sa,b,sb,type,fa,fb,label,lf){
+ const A=pt(r(a),sa,fa),B=pt(r(b),sb,fb);let d;const dx=Math.abs(B[0]-A[0]);
+ if(sa=='b'&&sb=='t'){const m=(A[1]+B[1])/2;d=`M${A} C${A[0]},${m} ${B[0]},${m} ${B}`}
+ else{const k=Math.max(60,dx*.45);const c1=[A[0]+(sa=='r'?k:sa=='l'?-k:0),A[1]+(sa=='b'?k:sa=='t'?-k:0)],c2=[B[0]+(sb=='r'?k:sb=='l'?-k:0),B[1]+(sb=='b'?k:sb=='t'?-k:0)];d=`M${A} C${c1} ${c2} ${B}`}
+ const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('fill','none');
+ const st={s:['#14284b','none','ar',3],p:['#a8823a','10 7','ag',3.2],q:['#8a8f99','3 6','aq',3]}[type];
+ p.setAttribute('stroke',st[0]);p.setAttribute('stroke-dasharray',st[1]);p.setAttribute('marker-end',`url(#${st[2]})`);p.setAttribute('stroke-width',st[3]);p.setAttribute('stroke-linecap','round');p.setAttribute('filter','url(#sh)');G.appendChild(p);
+ if(label){const L=p.getPointAtLength(p.getTotalLength()*(lf??.5));const g=document.createElementNS(NS,'g');
+  const t=document.createElementNS(NS,'text');t.textContent=label;t.setAttribute('x',L.x);t.setAttribute('y',L.y+5);t.setAttribute('text-anchor','middle');t.setAttribute('font-size','15');t.setAttribute('font-weight','700');t.setAttribute('font-family','Source Sans 3, sans-serif');t.setAttribute('fill',st[0]);
+  G.appendChild(g);g.appendChild(t);const bb=t.getBBox();const bg=document.createElementNS(NS,'rect');bg.setAttribute('x',bb.x-7);bg.setAttribute('y',bb.y-3);bg.setAttribute('width',bb.width+14);bg.setAttribute('height',bb.height+6);bg.setAttribute('rx',10);bg.setAttribute('fill','#fbf8f1');bg.setAttribute('stroke',st[0]);bg.setAttribute('stroke-width','1');g.insertBefore(bg,t);}
+}
+let LANG='el';
+function draw(){G.innerHTML='';S.setAttribute('width',W.offsetWidth);S.setAttribute('height',W.offsetHeight);const L=LBL[LANG];
+link('pgl','r','paris','l','s',.3,.3,L.patent);
+link('paris','b','gldf','t','s');
+link('gldf','b','godf','t','s');
+link('pgl','b','irsc','t','s',.3,.3);
+link('pgl','l','ugle','l','s',.7,.25);
+link('ant','b','ugle','t','s',.5,.5);
+link('godf','l','goi','l','s',.6,.3,L.fr,.5);
+link('verona','r','benef','l','s',.4,.7,L.w82,.5);
+link('benef','b','romas','t','q',.5,.5);
+link('godf','r','romas','l','s',.3,.3,L.ch,.72);
+link('romas','b','serene','t','s');
+link('ugle','r','serene','l','p',.7,.7,L.sus,.42);
+link('goi','r','pan','l','s',.8,.4,L.w63,.62);
+link('serene','b','pan','t','q',.85,.85);
+link('pan','b','gog','t','s',.5,.5);
+link('scot','r','gog','l','p',.5,.8,L.rho,.45);
+link('gog','b','glog','t','s');
+link('glog','b','nglg','t','s',.5,.84,L.six,.45);
+link('ugle','l','nglg','l','p',.85,.3,L.eve,.5);
+}
+
+function fit(){const st=document.getElementById('stage'),o=document.getElementById('outer');const s=Math.min(1,document.documentElement.clientWidth/1800);
+ st.style.transform=s<1?`scale(${s})`:'none';st.style.margin=s<1?'0':'0 auto';o.style.height=(W.offsetHeight*s)+'px';}
+function setLang(l){if(!LBL[l])l='el';LANG=l;document.documentElement.lang=l;
+ document.getElementById('content').innerHTML=document.getElementById('t-'+l).innerHTML;addIcons();
+ document.querySelectorAll('.langbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ document.title={el:'ΕΜΣΤΕ — Τεκτονική Καταγωγή',en:'NGLG — Masonic Lineage',es:'NGLG — Linaje Masónico'}[l];
+ try{localStorage.setItem('nglg-lang',l)}catch(e){}
+ if(history.replaceState)history.replaceState(null,'','#'+l);
+ requestAnimationFrame(()=>{draw();fit();});}
+document.querySelectorAll('.langbar button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+let init=(location.hash||'').slice(1);if(!LBL[init]){try{init=localStorage.getItem('nglg-lang')}catch(e){}}
+setLang(LBL[init]?init:'el');
+window.addEventListener('resize',fit);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{draw();fit();});
+window.addEventListener('load',()=>{draw();fit();});
+</script>
+</body></html>
